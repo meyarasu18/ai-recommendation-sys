@@ -1,0 +1,3 @@
+from collaborative_filtering import train_collaborative_model
+
+train_collaborative_model()
